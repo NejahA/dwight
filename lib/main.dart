@@ -187,7 +187,7 @@ class HomeScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Task Manager'),
+        title: const Text('In The Name of God: '),
         actions: [
           PopupMenuButton<TaskFilter>(
             onSelected: (v) => ref.read(filterProvider.notifier).set(v),
